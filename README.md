@@ -2,7 +2,6 @@
 
 A professional **Machine Learning-based Movie Recommendation System** developed using **Python, Flask, Scikit-learn, HTML, CSS, and JavaScript**. The application recommends movies based on content similarity by analyzing movie metadata such as genres, keywords, overview, cast, and director. The project features a modern **Netflix-inspired user interface** with a responsive design and an intelligent recommendation engine.
 
----
 
 # 📌 Project Overview
 
@@ -10,7 +9,6 @@ The AI-Powered Movie Recommendation System is designed to help users discover mo
 
 The project demonstrates the practical integration of **Machine Learning** with **Web Development**, making it suitable for academic projects, portfolios, and real-world applications.
 
----
 
 # 🚀 Features
 
@@ -26,7 +24,6 @@ The project demonstrates the practical integration of **Machine Learning** with 
 * 📱 Mobile-Friendly Layout
 * 🛠 Modular Project Structure
 
----
 
 # 🛠 Technologies Used
 
@@ -58,7 +55,6 @@ The project demonstrates the practical integration of **Machine Learning** with 
 * TMDB 5000 Movies Dataset
 * TMDB 5000 Credits Dataset
 
----
 
 # 🧠 Machine Learning Workflow
 
@@ -79,7 +75,6 @@ The recommendation engine follows the workflow below:
 7. Rank movies using a **Weighted Rating Formula**.
 8. Display the top recommended movies through the Flask web application.
 
----
 
 # 📂 Project Structure
 
@@ -101,9 +96,6 @@ Movie-Recommendation-System/
 │   └── script.js
 │
 └── README.md
-```
-
----
 
 # ⚙️ Installation
 
@@ -183,7 +175,6 @@ Contains:
 * Crew
 * Director Information
 
----
 
 # 🔍 Recommendation Algorithm
 
@@ -229,7 +220,6 @@ Movies are ranked using the weighted rating formula.
 
 Top recommended movies are displayed.
 
----
 
 # 📈 Machine Learning Components
 
@@ -244,7 +234,6 @@ Top recommended movies are displayed.
 | Weighted Rating     | Movie Ranking          |
 | Flask               | Backend Framework      |
 
----
 
 # 💻 User Interface
 
@@ -259,7 +248,6 @@ The application provides a modern Netflix-inspired interface with:
 * Smooth Animations
 * Mobile Optimization
 
----
 
 # 🔮 Future Enhancements
 
@@ -274,7 +262,6 @@ The application provides a modern Netflix-inspired interface with:
 * Watchlist Functionality
 * Cloud Deployment
 
----
 
 # 👨‍💻 Developer
 
@@ -284,12 +271,10 @@ The application provides a modern Netflix-inspired interface with:
 
 **Machine Learning Technique:** Content-Based Filtering
 
----
 
 # 📄 License
 
 This project is developed for educational, research, and portfolio purposes. It may be modified and extended for personal or commercial learning with appropriate attribution.
 
----
 
 ## ⭐ If you find this project useful, consider giving it a star on GitHub and contributing to future improvements.
